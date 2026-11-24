@@ -28,6 +28,7 @@
         href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
         rel="stylesheet">
 
+    <script>try { var t = localStorage.getItem('neb-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) { }</script>
     <link rel="stylesheet" href="styles.css">
     <script defer src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -81,7 +82,7 @@
     </section>
 
     <!-- Focus Mode Overlay -->
-    <div class="focus-overlay" aria-hidden="true">
+    <div class="focus-overlay" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
         <button class="focus-overlay__close" aria-label="Close">✕</button>
         <div class="focus-overlay__image-container">
             <img src="" alt="" />
@@ -109,7 +110,8 @@
         </div>
     </footer>
 
-    <!-- App Script -->
+    <!-- App Scripts -->
+    <script defer src="state-machines.js"></script>
     <script defer src="app.js"></script>
 </body>
 

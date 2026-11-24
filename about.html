@@ -28,6 +28,7 @@
         rel="stylesheet">
 
     <!-- Styles -->
+    <script>try { var t = localStorage.getItem('neb-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) { }</script>
     <link rel="stylesheet" href="styles.css">
 
     <!-- Libraries -->
@@ -169,7 +170,8 @@
         </div>
     </footer>
 
-    <!-- App Script -->
+    <!-- App Scripts -->
+    <script defer src="state-machines.js"></script>
     <script defer src="app.js"></script>
 </body>
 
