@@ -1,11 +1,30 @@
+# Environment & secrets
 .env
+.env.*
+!.env.example
+
+# Dependencies & virtual environments
 node_modules/
-.DS_Store
-
-.env
 venv/
+.venv/
 
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Backups & temp files
 backups/
+data/backups/
+*.bak
+*.tmp
 
+# Local notes & editor/OS files
 DESIGN_THINKING.md
-__pycache__
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+coverage/

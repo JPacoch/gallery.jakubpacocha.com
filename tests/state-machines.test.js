@@ -204,7 +204,7 @@ test('focus machine supports opening, switching, interruption during closing, an
         category: 'Tromso',
         exif: { camera: 'OM-D EM-5 MkIII', lens: '12-45mm', aperture: 'f/4', shutter: '1/250s', iso: '200' },
     };
-    const barePhoto = { id: '3', title: 'bare', category: 'General', exif: {} };
+    const barePhoto = { id: '3', title: 'bare', category: 'General', exif: { aperture: 'N/A', shutter: 'N/A', iso: 'Unknown' } };
 
     focus.send('OPEN', { index: 0, photo: filmPhoto, photoCount: 3 });
     assert.equal(focus.getSnapshot().state, 'opening');

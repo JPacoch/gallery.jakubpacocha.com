@@ -1,5 +1,5 @@
 /**
- * Noumena — Explicit Finite State Machine Kernel & Specs
+ * Noumena - Explicit Finite State Machine Kernel & Specs
  *
  * Zero-dependency, zero-build-step state machines designed for:
  *  - UX: eliminates race conditions, stuck screens, and broken fallbacks
@@ -426,6 +426,96 @@
         };
     }
 
+    function computeImageDimensions(aspectRatio, targetWidth) {
+        const parsed = parseAspectRatio(aspectRatio);
+        const width = targetWidth && targetWidth > 0 ? Math.round(targetWidth) : 1200;
+        if (!parsed) {
+            return { width, height: Math.round(width * 0.75) };
+        }
+        return {
+            width,
+            height: Math.max(1, Math.round(width / parsed.ratio)),
+        };
+    }
+
+    function getCloudinaryWebpURL(cloudName, publicId, width) {
+        if (!cloudName || !publicId) return '';
+        const cleanId = String(publicId).replace(/^\/+/, '');
+        const transforms = `f_webp,q_auto:good,w_${width || 'auto'},c_limit`;
+        return `https://res.cloudinary.com/${cloudName}/image/upload/${transforms}/${cleanId}`;
+    }
+
+    function buildPhotoAlt(photo, index) {
+        const p = photo || {};
+        if (p.alt && String(p.alt).trim()) {
+            return String(p.alt).trim();
+        }
+
+        const rawTitle = String(p.title || '').trim();
+        const isGenericTitle = !rawTitle || /^untitled(\s+\d+)?$/i.test(rawTitle);
+        const rawCategory = String(p.category || '').trim();
+        const categoryDisplay = rawCategory === 'Tromso'
+            ? 'Tromsø'
+            : rawCategory === '35mm'
+                ? '35mm film'
+                : rawCategory.toLowerCase() === 'general' || rawCategory.toLowerCase() === 'portfolio'
+                    ? ''
+                    : rawCategory;
+
+        const orientation = p.orientation === 'portrait'
+            ? 'portrait'
+            : p.orientation === 'landscape'
+                ? 'landscape'
+                : '';
+
+        const num = String(parseInt(p.id, 10) || (typeof index === 'number' ? index + 1 : 1)).padStart(2, '0');
+        const exif = p.exif || {};
+        const cleanField = (val) => {
+            const str = String(val || '').trim();
+            return str && str.toLowerCase() !== 'n/a' && str.toLowerCase() !== 'unknown' ? str : '';
+        };
+
+        const camera = cleanField(exif.camera);
+        const lens = cleanField(exif.lens);
+        const filmStock = cleanField(exif.filmStock);
+
+        let lead = '';
+        if (!isGenericTitle) {
+            const titled = rawTitle.charAt(0).toUpperCase() + rawTitle.slice(1);
+            lead = categoryDisplay
+                ? `${titled} - ${categoryDisplay} photograph`
+                : `${titled} - ${orientation ? `${orientation} ` : ''}photograph`;
+        } else if (categoryDisplay) {
+            lead = `${categoryDisplay}${orientation ? ` ${orientation}` : ''} photograph #${num}`;
+        } else {
+            lead = `${orientation ? orientation.charAt(0).toUpperCase() + orientation.slice(1) : 'Selected'} photograph #${num}`;
+        }
+
+        const details = [];
+        if (filmStock) {
+            details.push(`on ${filmStock}`);
+        }
+        if (camera && lens) {
+            details.push(`shot on ${camera} with ${lens}`);
+        } else if (camera) {
+            details.push(`shot on ${camera}`);
+        }
+
+        const suffix = details.length ? ` ${details.join(' ')}` : '';
+        return `${lead}${suffix} by Jakub Pacocha`;
+    }
+
+    function cleanExifValue(value) {
+        if (value === undefined || value === null) return '';
+        const str = String(value).trim();
+        if (!str) return '';
+        const lower = str.toLowerCase();
+        if (lower === 'n/a' || lower === 'unknown' || lower === 'none' || lower === '-') {
+            return '';
+        }
+        return str;
+    }
+
     function deriveExifView(photo) {
         if (!photo || !photo.exif || typeof photo.exif !== 'object') {
             return { exifMode: 'empty', exifFields: [] };
@@ -434,21 +524,25 @@
         const is35mm = photo.category === '35mm';
         const candidates = is35mm
             ? [
-                { label: 'Camera', value: photo.exif.camera },
-                { label: 'Lens', value: photo.exif.lens },
-                { label: 'Film', value: photo.exif.filmStock },
+                { key: 'camera', label: 'Camera', value: photo.exif.camera },
+                { key: 'lens', label: 'Lens', value: photo.exif.lens },
+                { key: 'film', label: 'Film', value: photo.exif.filmStock },
             ]
             : [
-                { label: 'Camera', value: photo.exif.camera },
-                { label: 'Lens', value: photo.exif.lens },
-                { label: 'Aperture', value: photo.exif.aperture },
-                { label: 'Shutter', value: photo.exif.shutter },
-                { label: 'ISO', value: photo.exif.iso },
+                { key: 'camera', label: 'Camera', value: photo.exif.camera },
+                { key: 'lens', label: 'Lens', value: photo.exif.lens },
+                { key: 'aperture', label: 'Aperture', value: photo.exif.aperture },
+                { key: 'shutter', label: 'Shutter', value: photo.exif.shutter },
+                { key: 'iso', label: 'ISO', value: photo.exif.iso },
             ];
 
         const exifFields = candidates
-            .filter((field) => field.value !== undefined && field.value !== null && String(field.value).trim() !== '')
-            .map((field) => ({ label: field.label, value: String(field.value) }));
+            .map((field) => ({
+                key: field.key,
+                label: field.label,
+                value: cleanExifValue(field.value),
+            }))
+            .filter((field) => field.value !== '');
 
         if (!exifFields.length) {
             return { exifMode: 'empty', exifFields: [] };
@@ -1429,7 +1523,7 @@
         '&#39;': "'",
         '&apos;': "'",
         '&nbsp;': ' ',
-        '&mdash;': '—',
+        '&mdash;': '-',
         '&ndash;': '–',
         '&hellip;': '…',
         '&copy;': '©',
@@ -1596,6 +1690,9 @@
         definitionToMermaid,
         isValidTheme,
         parseAspectRatio,
+        computeImageDimensions,
+        getCloudinaryWebpURL,
+        buildPhotoAlt,
         deriveExifView,
         tokenizeHeroHTML,
         renderSplitHeroHTML,

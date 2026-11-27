@@ -2,6 +2,7 @@
     'use strict';
 
     const THEME_STORAGE_KEY = 'neb-theme';
+    const LOADER_SEEN_KEY = 'noumena-loader-seen';
     const FOCUS_CLOSE_DURATION_MS = 400;
 
     const CONFIG = {
@@ -85,13 +86,25 @@
 
     // ── URL & Escaping Helpers ──
 
+    function safeSessionGet(key) {
+        try {
+            return window.sessionStorage ? window.sessionStorage.getItem(key) : null;
+        } catch (_err) {
+            return null;
+        }
+    }
+
+    function safeSessionSet(key, value) {
+        try {
+            if (window.sessionStorage) window.sessionStorage.setItem(key, value);
+        } catch (_err) {
+            // Ignore restricted sessionStorage
+        }
+    }
+
     function getCloudinaryURL(publicId, width) {
         const cloudName = galleryMachine.getSnapshot().context.cloudName || CONFIG.cloudName;
-        if (!cloudName || !publicId) return '';
-
-        const cleanId = String(publicId).replace(/^\/+/, '');
-        const transforms = `f_auto,q_auto:good,w_${width || 'auto'},c_limit,dpr_auto`;
-        return `https://res.cloudinary.com/${cloudName}/image/upload/${transforms}/${cleanId}`;
+        return M.getCloudinaryWebpURL(cloudName, publicId, width);
     }
 
     function getPhotoSrc(photo, width) {
@@ -234,19 +247,25 @@
             return;
         }
 
+        if (safeSessionGet(LOADER_SEEN_KEY) === '1') {
+            loaderMachine.send('SKIP', { reason: 'already_seen' });
+            return;
+        }
+
         const loaderText = loader.querySelector('.loader__text');
         if (!loaderText) {
             loaderMachine.send('SKIP', { reason: 'missing_element' });
             return;
         }
 
+        safeSessionSet(LOADER_SEEN_KEY, '1');
         loaderMachine.send('START');
 
         loaderTimeline = window.gsap.timeline();
         loaderTimeline
             .to(loaderText, {
                 opacity: 1,
-                duration: 0.6,
+                duration: 0.18,
                 ease: 'power2.out',
                 onComplete: () => {
                     loaderMachine.send('BRAND_REVEALED');
@@ -254,8 +273,8 @@
             })
             .to(loaderText, {
                 opacity: 0,
-                duration: 0.4,
-                delay: 0.3,
+                duration: 0.12,
+                delay: 0.08,
                 ease: 'power2.in',
                 onStart: () => {
                     loaderMachine.send('HOLD_COMPLETE');
@@ -266,7 +285,7 @@
             })
             .to(loader, {
                 yPercent: -100,
-                duration: 0.8,
+                duration: 0.25,
                 ease: 'power4.inOut',
                 onComplete: () => {
                     loaderMachine.send('EXIT_COMPLETE');
@@ -445,7 +464,7 @@
         const subtitle = hero.querySelector('.hero__subtitle');
 
         const intro = window.gsap.timeline({
-            delay: 0.65,
+            delay: loaderMachine.matches('skipped') ? 0.05 : 0.18,
             defaults: { ease: 'power3.out' },
             onComplete: () => {
                 revealMachine.send('REVEAL_COMPLETE');
@@ -456,7 +475,7 @@
             intro.from(eyebrow, {
                 opacity: 0,
                 y: 16,
-                duration: 0.7,
+                duration: 0.45,
             });
         }
 
@@ -464,11 +483,11 @@
             chars,
             {
                 y: 0,
-                duration: 1.15,
-                stagger: 0.018,
+                duration: 0.65,
+                stagger: 0.012,
                 ease: 'power4.out',
             },
-            eyebrow ? '-=0.2' : 0
+            eyebrow ? '-=0.15' : 0
         );
 
         if (subtitle) {
@@ -477,9 +496,9 @@
                 {
                     opacity: 1,
                     y: 0,
-                    duration: 0.9,
+                    duration: 0.5,
                 },
-                '-=0.62'
+                '-=0.35'
             );
         }
 
@@ -600,6 +619,7 @@
         return {
             id: source.id || `photo-${index + 1}`,
             title: source.title || `Untitled ${index + 1}`,
+            alt: source.alt || '',
             category: source.category || 'Portfolio',
             year: source.year || '',
             aspectRatio: source.aspectRatio || '',
@@ -608,6 +628,16 @@
             src: source.src || source.url || source.image || source.path || '',
             exif: source.exif || {},
         };
+    }
+
+    function sortPhotosDesc(photos) {
+        return [...photos].sort((a, b) => {
+            const idA = parseInt(a.id, 10);
+            const idB = parseInt(b.id, 10);
+            if (Number.isNaN(idA)) return 1;
+            if (Number.isNaN(idB)) return -1;
+            return idB - idA;
+        });
     }
 
     function syncGalleryDom(state, context) {
@@ -625,7 +655,7 @@
             grid.innerHTML =
                 '<p class="gallery-empty">No images available. Update <code>data/photos.json</code> and reload.</p>';
             if (countEl) countEl.textContent = '0 Works';
-        } else if (state === 'error') {
+        } else if (state === 'error' && !grid.querySelectorAll('.gallery-item').length) {
             grid.innerHTML =
                 '<p class="gallery-empty" role="alert">Unable to load gallery data. Check <code>data/photos.json</code> and reload.</p>';
             if (countEl) countEl.textContent = '0 Works';
@@ -641,25 +671,44 @@
         const countEl = document.querySelector('.section-header__count');
         if (!grid) return [];
 
-        grid.innerHTML = '';
+        const sortedPhotos = sortPhotosDesc(photos);
 
-        const sortedPhotos = [...photos].sort((a, b) => {
-            const idA = parseInt(a.id, 10);
-            const idB = parseInt(b.id, 10);
-            if (Number.isNaN(idA)) return 1;
-            if (Number.isNaN(idB)) return -1;
-            return idB - idA;
-        });
+        // Hydrate SSR / pre-rendered DOM without tearing down nodes (prevents CLS & image flash)
+        const ssrItems = grid.getAttribute('data-ssr') === 'true'
+            ? grid.querySelectorAll('.gallery-item')
+            : [];
+        if (
+            ssrItems.length === sortedPhotos.length &&
+            ssrItems.length > 0 &&
+            String(ssrItems[0].getAttribute('data-photo-id') || '') === String(sortedPhotos[0].id)
+        ) {
+            ssrItems.forEach((item) => {
+                const img = item.querySelector('img');
+                if (img && !img.complete) {
+                    img.addEventListener('load', scheduleScrollTriggerRefresh, { once: true });
+                }
+            });
+            if (countEl) {
+                countEl.textContent = `${sortedPhotos.length} Works`;
+            }
+            return sortedPhotos;
+        }
+
+        grid.innerHTML = '';
 
         sortedPhotos.forEach((photo, idx) => {
             const num = String(parseInt(photo.id, 10) || idx + 1).padStart(2, '0');
-            const src = getPhotoSrc(photo, 1200);
+            const src = getPhotoSrc(photo, 800);
+            const alt = M.buildPhotoAlt(photo, idx);
+            const dims = M.computeImageDimensions(photo.aspectRatio, 800);
             const parsedRatio = M.parseAspectRatio(photo.aspectRatio);
             const aspectStyle = parsedRatio ? ` style="aspect-ratio: auto ${parsedRatio.css};"` : '';
+            const eager = idx < 3;
 
-            const item = document.createElement('div');
+            const item = document.createElement('figure');
             item.className = 'gallery-item';
             item.dataset.index = String(idx);
+            item.setAttribute('data-photo-id', String(photo.id));
             item.setAttribute('tabindex', '0');
             item.setAttribute('role', 'button');
             item.setAttribute('aria-label', `Inspect ${photo.title}`);
@@ -667,13 +716,16 @@
                 <div class="gallery-item__wrapper">
                     <img
                         src="${escapeHTML(src)}"
-                        alt="${escapeHTML(photo.title)}"
-                        loading="lazy"${aspectStyle}
+                        alt="${escapeHTML(alt)}"
+                        width="${dims.width}"
+                        height="${dims.height}"
+                        loading="${eager ? 'eager' : 'lazy'}"
+                        decoding="async"${aspectStyle}
                     />
-                    <div class="gallery-item__meta">
+                    <figcaption class="gallery-item__meta">
                         <span class="gallery-item__title">${num}. ${escapeHTML(photo.title)}</span>
                         <span class="gallery-item__category">${escapeHTML(photo.category)}</span>
-                    </div>
+                    </figcaption>
                 </div>
             `;
 
@@ -758,14 +810,29 @@
             return;
         }
 
-        const screenAspect = window.innerWidth / Math.max(window.innerHeight, 1);
-        if (naturalAspect > screenAspect) {
-            overlayImg.style.width = '85vw';
+        const isMobile = window.innerWidth <= 768;
+        const maxWidthVw = isMobile ? 92 : 85;
+        const maxHeightVh = isMobile ? 66 : 80;
+        const boxAspect = (window.innerWidth * (maxWidthVw / 100)) /
+            Math.max(window.innerHeight * (maxHeightVh / 100), 1);
+
+        if (naturalAspect > boxAspect) {
+            overlayImg.style.width = `${maxWidthVw}vw`;
             overlayImg.style.height = 'auto';
         } else {
             overlayImg.style.width = 'auto';
-            overlayImg.style.height = '85vh';
+            overlayImg.style.height = `${maxHeightVh}vh`;
         }
+    }
+
+    function formatExposureChip(field) {
+        if (field.key === 'iso') {
+            return /^iso\b/i.test(field.value) ? field.value : `ISO ${field.value}`;
+        }
+        if (field.key === 'shutter') {
+            return /s$/i.test(field.value) ? field.value : `${field.value}s`;
+        }
+        return field.value;
     }
 
     function renderExifPanel(refs, exifMode, exifFields) {
@@ -777,15 +844,47 @@
             return;
         }
 
-        exifFields.forEach((field) => {
-            const el = document.createElement('div');
-            el.className = 'exif-item';
-            el.innerHTML = `
-                <div class="exif-item__label">${escapeHTML(field.label)}</div>
-                <div class="exif-item__value">${escapeHTML(field.value)}</div>
-            `;
-            refs.exifPanel.appendChild(el);
+        const cameraField = exifFields.find((f) => f.key === 'camera');
+        const lensField = exifFields.find((f) => f.key === 'lens');
+        const filmField = exifFields.find((f) => f.key === 'film');
+        const metricFields = exifFields.filter(
+            (f) => f.key === 'aperture' || f.key === 'shutter' || f.key === 'iso'
+        );
+
+        const parts = [];
+
+        if (cameraField || lensField) {
+            const gearLines = [];
+            if (cameraField) {
+                gearLines.push(`<span class="exif-hud__camera">${escapeHTML(cameraField.value)}</span>`);
+            }
+            if (lensField) {
+                gearLines.push(`<span class="exif-hud__lens">${escapeHTML(lensField.value)}</span>`);
+            }
+            parts.push(`<div class="exif-hud__gear">${gearLines.join('')}</div>`);
+        }
+
+        const chips = [];
+        if (exifMode === 'film') {
+            chips.push('<span class="exif-chip exif-chip--film-tag">35mm</span>');
+            if (filmField) {
+                chips.push(`<span class="exif-chip exif-chip--film">${escapeHTML(filmField.value)}</span>`);
+            }
+        }
+        metricFields.forEach((field) => {
+            chips.push(
+                `<span class="exif-chip" title="${escapeHTML(field.label)}">${escapeHTML(formatExposureChip(field))}</span>`
+            );
         });
+
+        if (chips.length) {
+            if (parts.length) {
+                parts.push('<span class="exif-hud__divider" aria-hidden="true"></span>');
+            }
+            parts.push(`<div class="exif-hud__metrics">${chips.join('')}</div>`);
+        }
+
+        refs.exifPanel.innerHTML = parts.join('');
     }
 
     function startHighResDownload(url, requestToken) {
@@ -904,9 +1003,10 @@
             const photo = currentPhotos[detail.context.activeIndex];
             if (!photo) return;
 
+            const photoAlt = M.buildPhotoAlt(photo, detail.context.activeIndex);
             overlay.setAttribute('aria-hidden', 'false');
-            overlay.setAttribute('aria-label', photo.title || 'Photo viewer');
-            overlayImg.alt = photo.title || 'Photo';
+            overlay.setAttribute('aria-label', photoAlt);
+            overlayImg.alt = photoAlt;
 
             renderExifPanel(focusOverlayRefs, detail.context.exifMode, detail.context.exifFields);
             loadFocusPhotoImage(photo, detail.context.activeIndex);
@@ -947,8 +1047,9 @@
             const photo = currentPhotos[detail.context.activeIndex];
             if (!photo) return;
 
-            overlay.setAttribute('aria-label', photo.title || 'Photo viewer');
-            overlayImg.alt = photo.title || 'Photo';
+            const photoAlt = M.buildPhotoAlt(photo, detail.context.activeIndex);
+            overlay.setAttribute('aria-label', photoAlt);
+            overlayImg.alt = photoAlt;
             renderExifPanel(focusOverlayRefs, detail.context.exifMode, detail.context.exifFields);
             loadFocusPhotoImage(photo, detail.context.activeIndex);
             preloadAdjacentPhotos(detail.context.activeIndex);
@@ -1194,7 +1295,7 @@
         revealMachine.send('START_ANIMATIONS');
 
         const tl = window.gsap.timeline({
-            delay: 0.6,
+            delay: loaderMachine.matches('skipped') ? 0.05 : 0.18,
             defaults: { ease: 'power3.out' },
             onComplete: () => {
                 revealMachine.send('REVEAL_COMPLETE');

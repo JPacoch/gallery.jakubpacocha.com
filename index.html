@@ -4,35 +4,776 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noumena - Cityscape, Landscape &amp; 35mm Film Photography by Jakub Pacocha</title>
     <meta name="description"
-        content="A curated portfolio of editorial, landscape, and portrait photography. Minimalist visual storytelling.">
+        content="Cityscape, landscape, travel, and 35mm film photographs by Jakub Pacocha - shot on Olympus Micro Four-Thirds and analog cameras.">
+    <meta name="author" content="Jakub Pacocha">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://gallery.jakubpacocha.com/">
 
-    <meta property="og:title" content="noumena — photo gallery">
+    <meta property="og:title" content="Noumena - Cityscape, Landscape &amp; 35mm Film Photography by Jakub Pacocha">
     <meta property="og:description"
-        content="A curated portfolio of editorial, landscape, and portrait photography. Minimalist visual storytelling.">
-    <meta property="og:image" content="assets/thumbnail.png">
+        content="Cityscape, landscape, travel, and 35mm film photographs by Jakub Pacocha.">
+    <meta property="og:url" content="https://gallery.jakubpacocha.com/">
+    <meta property="og:image" content="https://gallery.jakubpacocha.com/assets/og-home.jpg">
+    <meta property="og:image:secure_url" content="https://gallery.jakubpacocha.com/assets/og-home.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Noumena - Photo album for things in-themselves. Cityscapes, landscapes, and 35mm film photography by Jakub Pacocha.">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Noumena">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="noumena — photo gallery">
+    <meta name="twitter:title" content="Noumena - Cityscape, Landscape &amp; 35mm Film Photography by Jakub Pacocha">
     <meta name="twitter:description"
-        content="A curated portfolio of editorial, landscape, and portrait photography. Minimalist visual storytelling.">
-    <meta name="twitter:image" content="assets/thumbnail.png">
+        content="Cityscape, landscape, travel, and 35mm film photographs by Jakub Pacocha.">
+    <meta name="twitter:image" content="https://gallery.jakubpacocha.com/assets/og-home.jpg">
+    <meta name="twitter:image:alt" content="Noumena - Photo album for things in-themselves. Cityscapes, landscapes, and 35mm film photography by Jakub Pacocha.">
 
-    <title>noumena — photo gallery</title>
-    <link rel="icon" type="image/x-icon" href="assets/favicon.png">
+    <link rel="icon" type="image/webp" href="assets/favicon.webp">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
 
+    <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="preload" as="style"
         href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
-        rel="stylesheet">
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap">
+        <style>
+            .loader { display: none !important; }
+            .hero__char, .hero__subtitle, .gallery-item { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+        </style>
+    </noscript>
 
     <script>try { var t = localStorage.getItem('neb-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) { }</script>
     <link rel="stylesheet" href="styles.css">
     <script defer src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- SSR:JSONLD:START -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://gallery.jakubpacocha.com/#website",
+      "url": "https://gallery.jakubpacocha.com/",
+      "name": "Noumena - Photo Gallery",
+      "description": "Cityscape, landscape, travel, and 35mm film photography by Jakub Pacocha.",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha",
+      "name": "Jakub Pacocha",
+      "url": "https://www.jakubpacocha.com/",
+      "email": "mailto:pacochp@gmail.com",
+      "jobTitle": "Computer Engineer & Photographer",
+      "description": "Computer engineer and photographer from Bydgoszcz, Poland shooting cityscapes, landscapes, and 35mm film.",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Bydgoszcz, Poland"
+      },
+      "sameAs": [
+        "https://www.jakubpacocha.com/",
+        "https://www.instagram.com/jacquespacocha/",
+        "https://linktr.ee/jakubpacocha"
+      ],
+      "knowsAbout": [
+        "Cityscape Photography",
+        "Landscape Photography",
+        "35mm Film Photography",
+        "Micro Four-Thirds Photography"
+      ]
+    },
+    {
+      "@type": "ImageGallery",
+      "@id": "https://gallery.jakubpacocha.com/#gallery",
+      "url": "https://gallery.jakubpacocha.com/",
+      "name": "Noumena Selected Works",
+      "description": "Selected cityscape, landscape, travel, and 35mm film frames.",
+      "author": {
+        "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+      },
+      "numberOfItems": 46,
+      "associatedMedia": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/0008__z8phqh",
+          "name": "bycop",
+          "description": "Bycop - 35mm film photograph on Kodak Colorplus 200 shot on Minolta Dynax 5 with Minolta AF 50mm f/1.7 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1809,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/16650022_vscnnh",
+          "name": "krzeslo",
+          "description": "Krzeslo - 35mm film photograph on Agfaphoto APX 400 shot on Minolta Dynax 505si Super with Rokkor MD 50mm f/1.7 by Jakub Pacocha",
+          "width": 1200,
+          "height": 796,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/16650029_wgxykw",
+          "name": "vtm",
+          "description": "Vtm - 35mm film photograph on Agfaphoto APX 400 shot on Minolta Dynax 505si Super with 35-70 f/4 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1809,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/16650030_h8mver",
+          "name": "zeromski",
+          "description": "Zeromski - 35mm film photograph on Agfaphoto APX 400 shot on Minolta Dynax 505si Super with 35-70 f/4 by Jakub Pacocha",
+          "width": 1200,
+          "height": 796,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/18050029_maibrs",
+          "name": "wiselka",
+          "description": "Wiselka - 35mm film photograph on Agfaphoto APX 100 shot on Minolta X570 with Rokkor MD 50mm f/1.7 by Jakub Pacocha",
+          "width": 1200,
+          "height": 796,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/18050019_swunpt",
+          "name": "londontown",
+          "description": "Londontown - 35mm film photograph on Agfaphoto APX 100 shot on Minolta X570 with Rokkor MD 50mm f/1.7 by Jakub Pacocha",
+          "width": 1200,
+          "height": 796,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/18050014_lvcnzg",
+          "name": "stoj",
+          "description": "Stoj - 35mm film photograph on Agfaphoto APX 100 shot on Minolta X570 with Rokkor MD 50mm f/1.7 by Jakub Pacocha",
+          "width": 1200,
+          "height": 796,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/18050011_exhnlp",
+          "name": "fara",
+          "description": "Fara - 35mm film photograph on Agfaphoto APX 100 shot on Minolta X570 with Rokkor MD 50mm f/1.7 by Jakub Pacocha",
+          "width": 1200,
+          "height": 796,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/18050004_hyvyri",
+          "name": "sw trojcy",
+          "description": "Sw trojcy - 35mm film photograph on Agfaphoto APX 100 shot on Minolta X570 with Rokkor MD 50mm f/1.7 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1809,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/17840032_lhgnqh",
+          "name": "plup",
+          "description": "Plup - 35mm film photograph on Kodak Ultramax shot on Minolta Dynax 505si Super with 70-210 f/4 by Jakub Pacocha",
+          "width": 1200,
+          "height": 796,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/17840028_kunje4",
+          "name": "rondo onz",
+          "description": "Rondo onz - 35mm film photograph on Kodak Ultramax shot on Minolta Dynax 505si Super with Minolta AF 50mm f/1.7 by Jakub Pacocha",
+          "width": 1200,
+          "height": 796,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/17840008_wslfen",
+          "name": "kos",
+          "description": "Kos - 35mm film photograph on Kodak Ultramax shot on Minolta Dynax 505si Super with 70-210 f/4 by Jakub Pacocha",
+          "width": 1200,
+          "height": 796,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B240049_1_j4f5vf",
+          "name": "karmienie fiorda",
+          "description": "Karmienie fiorda - Tromsø photograph shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 900,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180249_1_ip4sgj",
+          "name": "Scotland #33",
+          "description": "Scotland landscape photograph #33 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 900,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180229_1_y7hn3c",
+          "name": "Storr",
+          "description": "Storr - Scotland photograph shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 1600,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180240_1_olaz29",
+          "name": "owieczki",
+          "description": "Owieczki - landscape photograph shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 900,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6190343_lsh8l4",
+          "name": "General #30",
+          "description": "Landscape photograph #30 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 900,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/000034_r3hl2a",
+          "name": "grabowno",
+          "description": "Grabowno - 35mm film photograph on Fomapan 400 shot on Canon EOS 300 with Canon EF 28-80mm f/3.5-5.6 by Jakub Pacocha",
+          "width": 1200,
+          "height": 811,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/000006_psde6b",
+          "name": "homies",
+          "description": "Homies - 35mm film photograph on Fomapan 400 shot on Canon EOS 300 with Canon EF 28-80mm f/3.5-5.6 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1522,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180273_cr16wa",
+          "name": "Scotland #27",
+          "description": "Scotland landscape photograph #27 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 676,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180281_f8crdl",
+          "name": "Scotland #26",
+          "description": "Scotland portrait photograph #26 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 2130,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180290_t1smw0",
+          "name": "Scotland #25",
+          "description": "Scotland landscape photograph #25 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 676,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180288_vrf6l1",
+          "name": "od zony",
+          "description": "Od zony - Scotland photograph shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 676,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180292_jpp4id",
+          "name": "Scotland #23",
+          "description": "Scotland landscape photograph #23 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 676,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6200423_h72sxh",
+          "name": "Scotland #22",
+          "description": "Scotland portrait photograph #22 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 1600,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250525_183859414_c1bztg",
+          "name": "cph",
+          "description": "Cph - landscape photograph shot on Pixel 6 by Jakub Pacocha",
+          "width": 1200,
+          "height": 904,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250818_194639072_1_w8mwse",
+          "name": "caloura",
+          "description": "Caloura - Portugal photograph shot on Pixel 6 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250822_103845413_xhiux3",
+          "name": "Portugal #19",
+          "description": "Portugal portrait photograph #19 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250822_144458786_bvw5ek",
+          "name": "se",
+          "description": "Se - Portugal photograph shot on Pixel 6 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250822_192409444_ws9oyg",
+          "name": "porto",
+          "description": "Porto - Portugal photograph shot on Pixel 6 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250814_181606743_fukvu1",
+          "name": "Portugal #16",
+          "description": "Portugal portrait photograph #16 shot on Pixel 6 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250618_091524956_1_ux56dt",
+          "name": "Scotland #15",
+          "description": "Scotland portrait photograph #15 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250617_185319164_1_fdk2oh",
+          "name": "Scotland #14",
+          "description": "Scotland portrait photograph #14 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250617_184336415_1_grnvkb",
+          "name": "Scotland #13",
+          "description": "Scotland portrait photograph #13 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250617_184255920_axoivx",
+          "name": "Scotland #12",
+          "description": "Scotland portrait photograph #12 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250617_180050117_1_bw5v7z",
+          "name": "Scotland #11",
+          "description": "Scotland portrait photograph #11 shot on Pixel 6 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250614_145240818_ss5sgk",
+          "name": "Scotland #10",
+          "description": "Scotland portrait photograph #10 shot on Pixel 6 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1594,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_8160098_jl1akh",
+          "name": "Portugal #9",
+          "description": "Portugal portrait photograph #09 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 2130,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_8160038_omoqrg",
+          "name": "Portugal #8",
+          "description": "Portugal landscape photograph #08 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 676,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_8160005_ad6eax",
+          "name": "Portugal #7",
+          "description": "Portugal landscape photograph #07 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 676,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B040008_zoukg4",
+          "name": "General #6",
+          "description": "Portrait photograph #06 shot on OM-D EM-5 MkIII with Lumix G 25mm f/1.7 by Jakub Pacocha",
+          "width": 1200,
+          "height": 1600,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B240097_yklpb9",
+          "name": "Tromso #5",
+          "description": "Tromsø landscape photograph #05 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 900,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B240084_mh0iac",
+          "name": "Tromso #4",
+          "description": "Tromsø landscape photograph #04 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 900,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B240070_brahyv",
+          "name": "yield",
+          "description": "Yield - Tromsø photograph shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 900,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B240061_ywsa2c",
+          "name": "Tromso #2",
+          "description": "Tromsø landscape photograph #02 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha",
+          "width": 1200,
+          "height": 900,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/000016780031_psuy3y",
+          "name": "road",
+          "description": "Road - 35mm film photograph shot on Zenith E with Helios 44-2 58mm f/2 by Jakub Pacocha",
+          "width": 1200,
+          "height": 795,
+          "encodingFormat": "image/webp",
+          "creator": {
+            "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+          },
+          "copyrightNotice": "© 2026 Jakub Pacocha"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://gallery.jakubpacocha.com/#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://gallery.jakubpacocha.com/"
+      },
+      "headline": "Noumena - Cityscape, Landscape & 35mm Film Photography by Jakub Pacocha",
+      "description": "Selected digital Micro Four-Thirds and 35mm analog photographs.",
+      "image": "https://gallery.jakubpacocha.com/assets/og-home.jpg",
+      "author": {
+        "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+      },
+      "publisher": {
+        "@id": "https://gallery.jakubpacocha.com/about.html#jakub-pacocha"
+      },
+      "datePublished": "2026-01-01",
+      "dateModified": "2026-11-24",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://gallery.jakubpacocha.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://gallery.jakubpacocha.com/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://gallery.jakubpacocha.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I view camera EXIF details and 35mm film stocks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Click or press Enter on any photograph to open Focus Mode. Digital images display the camera body, lens, aperture, shutter speed, and ISO; 35mm film scans list the analog camera, lens, and film stock such as Kodak Ultramax, Fomapan 400, or AgfaPhoto APX. Use Left and Right arrow keys to step between frames."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What cameras and lenses are used in Noumena?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Digital photographs are mostly shot on an Olympus OM-D E-M5 Mk III paired with M. Zuiko 12-45mm f/4 PRO and 20mm f/1.4 PRO lenses. Film frames are shot on 35mm bodies including Canon EOS 300, Canon EOS 30, Minolta X570, Minolta Dynax 505si Super, and Zenith E."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I license or request prints of these photographs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All photographs in Noumena are copyright Jakub Pacocha. For print requests, licensing, or collaborations, email pacochp@gmail.com with the frame number and title."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- SSR:JSONLD:END -->
 </head>
 
 <body>
@@ -43,8 +784,8 @@
     </div>
 
     <!-- Navigation -->
-    <nav class="nav">
-        <a href="index.html" class="nav__logo">noumena</a>
+    <nav class="nav" aria-label="Primary">
+        <a href="./" class="nav__logo">noumena</a>
         <div class="nav__actions">
             <a class="nav__link" href="about.html">About</a>
             <a class="nav__link" href="#footer">Contact</a>
@@ -52,40 +793,476 @@
         </div>
     </nav>
 
-    <!-- Hero -->
-    <header class="hero" id="hero">
+    <main>
+        <!-- Hero -->
+        <header class="hero" id="hero">
+            <div class="hero__content" data-parallax data-speed="-0.2">
+                <h1 class="hero__title font-display">
+                    <span class="hero__line">Photo album</span>
+                    <span class="hero__line">for <i>things</i></span>
+                    <span class="hero__line"><i>in-themselves</i>.</span>
+                </h1>
+                <p class="hero__subtitle">
+                    I shoot cityscapes, landscapes, and 35mm film while traveling. Welcome to my gallery of frames.
+                </p>
+            </div>
+        </header>
 
-        <div class="hero__content" data-parallax data-speed="-0.2">
-            <h1 class="hero__title font-display">
-                <span class="hero__line">Photo album</span>
-                <span class="hero__line">for <i>things</i></span>
-                <span class="hero__line"><i>in-themselves</i>.</span>
-            </h1>
-            <p class="hero__subtitle">
-                I shoot mostly cityscapes, landscapes and do travel photography. Welcome to my selective gallery.
-            </p>
+        <!-- Gallery -->
+        <div class="section-header" id="gallery">
+            <h2 class="section-header__title font-display">Selected Works</h2>
+            <span class="section-header__count"><!-- SSR:COUNT:START -->46 Works<!-- SSR:COUNT:END --></span>
         </div>
+        <section class="gallery" aria-label="Selected photographs">
+            <div class="masonry-grid" data-ssr="true"><!-- SSR:GALLERY:START -->
+            <figure class="gallery-item" data-index="0" data-photo-id="46" tabindex="0" role="button" aria-label="Inspect bycop">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/0008__z8phqh" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/0008__z8phqh 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/0008__z8phqh 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/0008__z8phqh 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Bycop - 35mm film photograph on Kodak Colorplus 200 shot on Minolta Dynax 5 with Minolta AF 50mm f/1.7 by Jakub Pacocha" width="800" height="1206" loading="eager" decoding="async" fetchpriority="high" style="aspect-ratio: auto 191 / 288;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">46. bycop</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="1" data-photo-id="45" tabindex="0" role="button" aria-label="Inspect krzeslo">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/16650022_vscnnh" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/16650022_vscnnh 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/16650022_vscnnh 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/16650022_vscnnh 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Krzeslo - 35mm film photograph on Agfaphoto APX 400 shot on Minolta Dynax 505si Super with Rokkor MD 50mm f/1.7 by Jakub Pacocha" width="800" height="531" loading="eager" decoding="async" fetchpriority="high" style="aspect-ratio: auto 193 / 128;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">45. krzeslo</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="2" data-photo-id="44" tabindex="0" role="button" aria-label="Inspect vtm">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/16650029_wgxykw" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/16650029_wgxykw 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/16650029_wgxykw 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/16650029_wgxykw 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Vtm - 35mm film photograph on Agfaphoto APX 400 shot on Minolta Dynax 505si Super with 35-70 f/4 by Jakub Pacocha" width="800" height="1206" loading="eager" decoding="async" fetchpriority="high" style="aspect-ratio: auto 128 / 193;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">44. vtm</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="3" data-photo-id="43" tabindex="0" role="button" aria-label="Inspect zeromski">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/16650030_h8mver" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/16650030_h8mver 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/16650030_h8mver 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/16650030_h8mver 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Zeromski - 35mm film photograph on Agfaphoto APX 400 shot on Minolta Dynax 505si Super with 35-70 f/4 by Jakub Pacocha" width="800" height="531" loading="lazy" decoding="async" style="aspect-ratio: auto 193 / 128;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">43. zeromski</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="4" data-photo-id="42" tabindex="0" role="button" aria-label="Inspect wiselka">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/18050029_maibrs" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/18050029_maibrs 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/18050029_maibrs 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/18050029_maibrs 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Wiselka - 35mm film photograph on Agfaphoto APX 100 shot on Minolta X570 with Rokkor MD 50mm f/1.7 by Jakub Pacocha" width="800" height="531" loading="lazy" decoding="async" style="aspect-ratio: auto 193 / 128;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">42. wiselka</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="5" data-photo-id="41" tabindex="0" role="button" aria-label="Inspect londontown">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/18050019_swunpt" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/18050019_swunpt 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/18050019_swunpt 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/18050019_swunpt 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Londontown - 35mm film photograph on Agfaphoto APX 100 shot on Minolta X570 with Rokkor MD 50mm f/1.7 by Jakub Pacocha" width="800" height="531" loading="lazy" decoding="async" style="aspect-ratio: auto 193 / 128;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">41. londontown</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="6" data-photo-id="40" tabindex="0" role="button" aria-label="Inspect stoj">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/18050014_lvcnzg" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/18050014_lvcnzg 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/18050014_lvcnzg 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/18050014_lvcnzg 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Stoj - 35mm film photograph on Agfaphoto APX 100 shot on Minolta X570 with Rokkor MD 50mm f/1.7 by Jakub Pacocha" width="800" height="531" loading="lazy" decoding="async" style="aspect-ratio: auto 193 / 128;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">40. stoj</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="7" data-photo-id="39" tabindex="0" role="button" aria-label="Inspect fara">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/18050011_exhnlp" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/18050011_exhnlp 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/18050011_exhnlp 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/18050011_exhnlp 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Fara - 35mm film photograph on Agfaphoto APX 100 shot on Minolta X570 with Rokkor MD 50mm f/1.7 by Jakub Pacocha" width="800" height="531" loading="lazy" decoding="async" style="aspect-ratio: auto 193 / 128;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">39. fara</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="8" data-photo-id="38" tabindex="0" role="button" aria-label="Inspect sw trojcy">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/18050004_hyvyri" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/18050004_hyvyri 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/18050004_hyvyri 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/18050004_hyvyri 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Sw trojcy - 35mm film photograph on Agfaphoto APX 100 shot on Minolta X570 with Rokkor MD 50mm f/1.7 by Jakub Pacocha" width="800" height="1206" loading="lazy" decoding="async" style="aspect-ratio: auto 128 / 193;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">38. sw trojcy</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="9" data-photo-id="37" tabindex="0" role="button" aria-label="Inspect plup">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/17840032_lhgnqh" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/17840032_lhgnqh 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/17840032_lhgnqh 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/17840032_lhgnqh 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Plup - 35mm film photograph on Kodak Ultramax shot on Minolta Dynax 505si Super with 70-210 f/4 by Jakub Pacocha" width="800" height="531" loading="lazy" decoding="async" style="aspect-ratio: auto 193 / 128;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">37. plup</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="10" data-photo-id="36" tabindex="0" role="button" aria-label="Inspect rondo onz">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/17840028_kunje4" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/17840028_kunje4 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/17840028_kunje4 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/17840028_kunje4 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Rondo onz - 35mm film photograph on Kodak Ultramax shot on Minolta Dynax 505si Super with Minolta AF 50mm f/1.7 by Jakub Pacocha" width="800" height="531" loading="lazy" decoding="async" style="aspect-ratio: auto 193 / 128;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">36. rondo onz</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="11" data-photo-id="35" tabindex="0" role="button" aria-label="Inspect kos">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/17840008_wslfen" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/17840008_wslfen 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/17840008_wslfen 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/17840008_wslfen 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Kos - 35mm film photograph on Kodak Ultramax shot on Minolta Dynax 505si Super with 70-210 f/4 by Jakub Pacocha" width="800" height="531" loading="lazy" decoding="async" style="aspect-ratio: auto 193 / 128;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">35. kos</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="12" data-photo-id="34" tabindex="0" role="button" aria-label="Inspect karmienie fiorda">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B240049_1_j4f5vf" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_B240049_1_j4f5vf 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B240049_1_j4f5vf 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B240049_1_j4f5vf 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Karmienie fiorda - Tromsø photograph shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="600" loading="lazy" decoding="async" style="aspect-ratio: auto 4 / 3;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">34. karmienie fiorda</span>
+                        <span class="gallery-item__category">Tromso</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="13" data-photo-id="33" tabindex="0" role="button" aria-label="Inspect Scotland photograph #33">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180249_1_ip4sgj" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_6180249_1_ip4sgj 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180249_1_ip4sgj 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180249_1_ip4sgj 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland landscape photograph #33 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="600" loading="lazy" decoding="async" style="aspect-ratio: auto 4 / 3;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">33. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="14" data-photo-id="32" tabindex="0" role="button" aria-label="Inspect Storr">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180229_1_y7hn3c" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_6180229_1_y7hn3c 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180229_1_y7hn3c 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180229_1_y7hn3c 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Storr - Scotland photograph shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="1067" loading="lazy" decoding="async" style="aspect-ratio: auto 3 / 4;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">32. Storr</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="15" data-photo-id="31" tabindex="0" role="button" aria-label="Inspect owieczki">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180240_1_olaz29" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_6180240_1_olaz29 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180240_1_olaz29 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180240_1_olaz29 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Owieczki - landscape photograph shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="600" loading="lazy" decoding="async" style="aspect-ratio: auto 4 / 3;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">31. owieczki</span>
+                        <span class="gallery-item__category">General</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="16" data-photo-id="30" tabindex="0" role="button" aria-label="Inspect General photograph #30">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6190343_lsh8l4" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_6190343_lsh8l4 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6190343_lsh8l4 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6190343_lsh8l4 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Landscape photograph #30 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="600" loading="lazy" decoding="async" style="aspect-ratio: auto 4 / 3;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">30. Untitled</span>
+                        <span class="gallery-item__category">General</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="17" data-photo-id="29" tabindex="0" role="button" aria-label="Inspect grabowno">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/000034_r3hl2a" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/000034_r3hl2a 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/000034_r3hl2a 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/000034_r3hl2a 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Grabowno - 35mm film photograph on Fomapan 400 shot on Canon EOS 300 with Canon EF 28-80mm f/3.5-5.6 by Jakub Pacocha" width="800" height="540" loading="lazy" decoding="async" style="aspect-ratio: auto 909 / 614;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">29. grabowno</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="18" data-photo-id="28" tabindex="0" role="button" aria-label="Inspect homies">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/000006_psde6b" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/000006_psde6b 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/000006_psde6b 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/000006_psde6b 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Homies - 35mm film photograph on Fomapan 400 shot on Canon EOS 300 with Canon EF 28-80mm f/3.5-5.6 by Jakub Pacocha" width="800" height="1014" loading="lazy" decoding="async" style="aspect-ratio: auto 1205 / 1528;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">28. homies</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="19" data-photo-id="27" tabindex="0" role="button" aria-label="Inspect Scotland photograph #27">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180273_cr16wa" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_6180273_cr16wa 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180273_cr16wa 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180273_cr16wa 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland landscape photograph #27 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="451" loading="lazy" decoding="async" style="aspect-ratio: auto 648 / 365;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">27. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="20" data-photo-id="26" tabindex="0" role="button" aria-label="Inspect Scotland photograph #26">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180281_f8crdl" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_6180281_f8crdl 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180281_f8crdl 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180281_f8crdl 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland portrait photograph #26 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="1420" loading="lazy" decoding="async" style="aspect-ratio: auto 365 / 648;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">26. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="21" data-photo-id="25" tabindex="0" role="button" aria-label="Inspect Scotland photograph #25">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180290_t1smw0" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_6180290_t1smw0 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180290_t1smw0 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180290_t1smw0 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland landscape photograph #25 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="451" loading="lazy" decoding="async" style="aspect-ratio: auto 648 / 365;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">25. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="22" data-photo-id="24" tabindex="0" role="button" aria-label="Inspect od zony">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180288_vrf6l1" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_6180288_vrf6l1 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180288_vrf6l1 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180288_vrf6l1 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Od zony - Scotland photograph shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="451" loading="lazy" decoding="async" style="aspect-ratio: auto 648 / 365;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">24. od zony</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="23" data-photo-id="23" tabindex="0" role="button" aria-label="Inspect Scotland photograph #23">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180292_jpp4id" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_6180292_jpp4id 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6180292_jpp4id 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6180292_jpp4id 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland landscape photograph #23 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="451" loading="lazy" decoding="async" style="aspect-ratio: auto 648 / 365;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">23. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="24" data-photo-id="22" tabindex="0" role="button" aria-label="Inspect Scotland photograph #22">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6200423_h72sxh" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_6200423_h72sxh 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_6200423_h72sxh 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_6200423_h72sxh 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland portrait photograph #22 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="1067" loading="lazy" decoding="async" style="aspect-ratio: auto 3 / 4;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">22. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="25" data-photo-id="21" tabindex="0" role="button" aria-label="Inspect cph">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250525_183859414_c1bztg" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250525_183859414_c1bztg 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250525_183859414_c1bztg 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250525_183859414_c1bztg 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Cph - landscape photograph shot on Pixel 6 by Jakub Pacocha" width="800" height="602" loading="lazy" decoding="async" style="aspect-ratio: auto 85 / 64;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">21. cph</span>
+                        <span class="gallery-item__category">General</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="26" data-photo-id="20" tabindex="0" role="button" aria-label="Inspect caloura">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250818_194639072_1_w8mwse" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250818_194639072_1_w8mwse 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250818_194639072_1_w8mwse 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250818_194639072_1_w8mwse 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Caloura - Portugal photograph shot on Pixel 6 by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 64 / 85;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">20. caloura</span>
+                        <span class="gallery-item__category">Portugal</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="27" data-photo-id="19" tabindex="0" role="button" aria-label="Inspect Portugal photograph #19">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250822_103845413_xhiux3" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250822_103845413_xhiux3 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250822_103845413_xhiux3 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250822_103845413_xhiux3 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Portugal portrait photograph #19 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 64 / 85;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">19. Untitled</span>
+                        <span class="gallery-item__category">Portugal</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="28" data-photo-id="18" tabindex="0" role="button" aria-label="Inspect se">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250822_144458786_bvw5ek" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250822_144458786_bvw5ek 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250822_144458786_bvw5ek 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250822_144458786_bvw5ek 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Se - Portugal photograph shot on Pixel 6 by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 64 / 85;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">18. se</span>
+                        <span class="gallery-item__category">Portugal</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="29" data-photo-id="17" tabindex="0" role="button" aria-label="Inspect porto">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250822_192409444_ws9oyg" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250822_192409444_ws9oyg 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250822_192409444_ws9oyg 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250822_192409444_ws9oyg 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Porto - Portugal photograph shot on Pixel 6 by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 64 / 85;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">17. porto</span>
+                        <span class="gallery-item__category">Portugal</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="30" data-photo-id="16" tabindex="0" role="button" aria-label="Inspect Portugal photograph #16">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250814_181606743_fukvu1" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250814_181606743_fukvu1 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250814_181606743_fukvu1 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250814_181606743_fukvu1 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Portugal portrait photograph #16 shot on Pixel 6 by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 64 / 85;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">16. Untitled</span>
+                        <span class="gallery-item__category">Portugal</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="31" data-photo-id="15" tabindex="0" role="button" aria-label="Inspect Scotland photograph #15">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250618_091524956_1_ux56dt" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250618_091524956_1_ux56dt 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250618_091524956_1_ux56dt 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250618_091524956_1_ux56dt 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland portrait photograph #15 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 64 / 85;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">15. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="32" data-photo-id="14" tabindex="0" role="button" aria-label="Inspect Scotland photograph #14">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250617_185319164_1_fdk2oh" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250617_185319164_1_fdk2oh 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250617_185319164_1_fdk2oh 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250617_185319164_1_fdk2oh 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland portrait photograph #14 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 64 / 85;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">14. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="33" data-photo-id="13" tabindex="0" role="button" aria-label="Inspect Scotland photograph #13">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250617_184336415_1_grnvkb" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250617_184336415_1_grnvkb 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250617_184336415_1_grnvkb 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250617_184336415_1_grnvkb 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland portrait photograph #13 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 64 / 85;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">13. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="34" data-photo-id="12" tabindex="0" role="button" aria-label="Inspect Scotland photograph #12">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250617_184255920_axoivx" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250617_184255920_axoivx 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250617_184255920_axoivx 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250617_184255920_axoivx 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland portrait photograph #12 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 64 / 85;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">12. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="35" data-photo-id="11" tabindex="0" role="button" aria-label="Inspect Scotland photograph #11">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250617_180050117_1_bw5v7z" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250617_180050117_1_bw5v7z 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250617_180050117_1_bw5v7z 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250617_180050117_1_bw5v7z 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland portrait photograph #11 shot on Pixel 6 by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 64 / 85;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">11. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="36" data-photo-id="10" tabindex="0" role="button" aria-label="Inspect Scotland photograph #10">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250614_145240818_ss5sgk" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/PXL_20250614_145240818_ss5sgk 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/PXL_20250614_145240818_ss5sgk 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/PXL_20250614_145240818_ss5sgk 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Scotland portrait photograph #10 shot on Pixel 6 by Jakub Pacocha" width="800" height="1063" loading="lazy" decoding="async" style="aspect-ratio: auto 3017 / 4007;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">10. Untitled</span>
+                        <span class="gallery-item__category">Scotland</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="37" data-photo-id="9" tabindex="0" role="button" aria-label="Inspect Portugal photograph #09">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_8160098_jl1akh" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_8160098_jl1akh 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_8160098_jl1akh 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_8160098_jl1akh 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Portugal portrait photograph #09 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="1420" loading="lazy" decoding="async" style="aspect-ratio: auto 365 / 648;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">09. Untitled</span>
+                        <span class="gallery-item__category">Portugal</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="38" data-photo-id="8" tabindex="0" role="button" aria-label="Inspect Portugal photograph #08">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_8160038_omoqrg" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_8160038_omoqrg 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_8160038_omoqrg 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_8160038_omoqrg 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Portugal landscape photograph #08 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="451" loading="lazy" decoding="async" style="aspect-ratio: auto 648 / 365;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">08. Untitled</span>
+                        <span class="gallery-item__category">Portugal</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="39" data-photo-id="7" tabindex="0" role="button" aria-label="Inspect Portugal photograph #07">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_8160005_ad6eax" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_8160005_ad6eax 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_8160005_ad6eax 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_8160005_ad6eax 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Portugal landscape photograph #07 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="451" loading="lazy" decoding="async" style="aspect-ratio: auto 648 / 365;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">07. Untitled</span>
+                        <span class="gallery-item__category">Portugal</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="40" data-photo-id="6" tabindex="0" role="button" aria-label="Inspect General photograph #06">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B040008_zoukg4" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_B040008_zoukg4 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B040008_zoukg4 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B040008_zoukg4 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Portrait photograph #06 shot on OM-D EM-5 MkIII with Lumix G 25mm f/1.7 by Jakub Pacocha" width="800" height="1067" loading="lazy" decoding="async" style="aspect-ratio: auto 3 / 4;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">06. Untitled</span>
+                        <span class="gallery-item__category">General</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="41" data-photo-id="5" tabindex="0" role="button" aria-label="Inspect Tromso photograph #05">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B240097_yklpb9" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_B240097_yklpb9 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B240097_yklpb9 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B240097_yklpb9 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Tromsø landscape photograph #05 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="600" loading="lazy" decoding="async" style="aspect-ratio: auto 4 / 3;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">05. Untitled</span>
+                        <span class="gallery-item__category">Tromso</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="42" data-photo-id="4" tabindex="0" role="button" aria-label="Inspect Tromso photograph #04">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B240084_mh0iac" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_B240084_mh0iac 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B240084_mh0iac 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B240084_mh0iac 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Tromsø landscape photograph #04 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="600" loading="lazy" decoding="async" style="aspect-ratio: auto 4 / 3;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">04. Untitled</span>
+                        <span class="gallery-item__category">Tromso</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="43" data-photo-id="3" tabindex="0" role="button" aria-label="Inspect yield">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B240070_brahyv" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_B240070_brahyv 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B240070_brahyv 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B240070_brahyv 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Yield - Tromsø photograph shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="600" loading="lazy" decoding="async" style="aspect-ratio: auto 4 / 3;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">03. yield</span>
+                        <span class="gallery-item__category">Tromso</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="44" data-photo-id="2" tabindex="0" role="button" aria-label="Inspect Tromso photograph #02">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B240061_ywsa2c" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/_B240061_ywsa2c 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/_B240061_ywsa2c 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/_B240061_ywsa2c 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Tromsø landscape photograph #02 shot on OM-D EM-5 MkIII with M. Zuiko 12-45mm f/4 PRO by Jakub Pacocha" width="800" height="600" loading="lazy" decoding="async" style="aspect-ratio: auto 4 / 3;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">02. Untitled</span>
+                        <span class="gallery-item__category">Tromso</span>
+                    </figcaption>
+                </div>
+            </figure>
+            <figure class="gallery-item" data-index="45" data-photo-id="1" tabindex="0" role="button" aria-label="Inspect road">
+                <div class="gallery-item__wrapper">
+                    <img src="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/000016780031_psuy3y" srcset="https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_480,c_limit/000016780031_psuy3y 480w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_800,c_limit/000016780031_psuy3y 800w, https://res.cloudinary.com/den0uvu8n/image/upload/f_webp,q_auto:good,w_1200,c_limit/000016780031_psuy3y 1200w" sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 31vw" alt="Road - 35mm film photograph shot on Zenith E with Helios 44-2 58mm f/2 by Jakub Pacocha" width="800" height="530" loading="lazy" decoding="async" style="aspect-ratio: auto 1545 / 1024;" />
+                    <figcaption class="gallery-item__meta">
+                        <span class="gallery-item__title">01. road</span>
+                        <span class="gallery-item__category">35mm</span>
+                    </figcaption>
+                </div>
+            </figure>
+        <!-- SSR:GALLERY:END --></div>
+        </section>
 
-        <div class="hero__scroll">
-            <span class="hero__scroll-text">Scroll</span>
-            <span class="hero__scroll-line"></span>
-        </div>
-    </header>
-
-    <!-- Gallery -->
-    <div class="section-header" id="gallery">
-        <h2 class="section-header__title font-display">Selected Works</h2>
-        <span class="section-header__count"></span>
-    </div>
-    <section class="gallery">
-        <div class="masonry-grid"></div>
-    </section>
+        <!-- FAQ -->
+        <section class="faq" id="faq" aria-labelledby="faq-heading">
+            <h2 id="faq-heading" class="faq__title font-display">Questions &amp; Notes</h2>
+            <div class="faq__list">
+                <details class="faq__item">
+                    <summary class="faq__question">How can I view camera EXIF details and 35mm film stocks?</summary>
+                    <p class="faq__answer">
+                        Click or press Enter on any photograph to open Focus Mode. Digital images display the camera body, lens, aperture, shutter speed, and ISO; 35mm film scans list the analog camera, lens, and film stock such as Kodak Ultramax, Fomapan 400, or AgfaPhoto APX. Use Left and Right arrow keys to step between frames.
+                    </p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question">What cameras and lenses you're using?</summary>
+                    <p class="faq__answer">
+                        Digital photographs are mostly shot on an Olympus OM-D E-M5 Mk III paired with M. Zuiko 12-45mm f/4 PRO and 20mm f/1.4 PRO lenses. Film frames are shot on 35mm bodies including Canon EOS 300, Canon EOS 30, Minolta X570, Minolta Dynax 5. See the complete setup on the <a href="about.html#gear" class="inline-link">About page</a>.
+                    </p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question">Can I license these photographs?</summary>
+                    <p class="faq__answer">
+                        All photographs are copyright Jakub Pacocha. For print requests, licensing or collaborations, email <a href="mailto:pacochp@gmail.com" class="inline-link">pacochp@gmail.com</a> with the frame number and title.
+                    </p>
+                </details>
+            </div>
+        </section>
+    </main>
 
     <!-- Focus Mode Overlay -->
     <div class="focus-overlay" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
         <button class="focus-overlay__close" aria-label="Close">✕</button>
         <div class="focus-overlay__image-container">
-            <img src="" alt="" />
+            <img alt="" decoding="async" />
         </div>
         <div class="focus-overlay__exif"></div>
     </div>
@@ -102,8 +1279,9 @@
                 <span class="footer__location">Bydgoszcz, PL</span>
             </div>
             <div class="footer__links">
-                <a href="https://www.instagram.com/jacquespacocha/" class="footer__link">Instagram</a>
-                <a href="https://www.jakubpacocha.com/" class="footer__link">Website</a>
+                <a href="about.html" class="footer__link">About</a>
+                <a href="https://www.instagram.com/jacquespacocha/" target="_blank" rel="me noopener noreferrer" class="footer__link">Instagram</a>
+                <a href="https://www.jakubpacocha.com/" target="_blank" rel="me noopener noreferrer" class="footer__link">Website</a>
                 <a href="mailto:pacochp@gmail.com" class="footer__link">Email</a>
             </div>
             <span class="footer__copyright">© 2026 Jakub Pacocha. All rights reserved.</span>
